@@ -2,7 +2,7 @@ import serial
 import time
 import json
 import mysql.connector
-
+#python sensor.py
 # ==========================================
 # CONEXÃO COM O BANCO DE DADOS
 # ==========================================
